@@ -1,3 +1,5 @@
+
+
 # genSets
 idea plugin for generate variable set methods
 
@@ -14,8 +16,9 @@ class Foo{
 
 ```
 Foo foo = new Foo();
-foo.allSet
+foo.allset
 ```
+*(Press **Tab** to expand)*
 
 
 ```
@@ -26,4 +29,3 @@ foo.setBar();
 foo.setTest();
 foo.setLike();
 ```
-
